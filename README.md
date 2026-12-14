@@ -53,6 +53,8 @@ The notebook includes:
 - Standardization of numerical variables
 - A multiple linear regression model
 - R2, MAE, and RMSE evaluation
+- Created a actual vs prediced plot which gives an idea of the hit rate of model
+- Created linear regression coeff histogram plot
 
 ## Multiple Linear Regression
 
